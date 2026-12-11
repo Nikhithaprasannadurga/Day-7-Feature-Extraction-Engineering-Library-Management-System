@@ -1,0 +1,8 @@
+LIBRARY FEATURE ENGINEERING REPORT
+Rows analyzed: 360
+Baseline R-squared: 0.3511
+Engineered R-squared: 0.3801
+Baseline MAE: 0.5932
+Engineered MAE: 0.5701
+Engineered feature count: 14
+Note: R-squared improvement is data-dependent; no improvement is guaranteed.
